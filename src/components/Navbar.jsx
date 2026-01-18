@@ -11,7 +11,7 @@ const Navbar = () => {
             <img onClick={()=> navigate(1)} className="w-8 bg-black p-2 rounded-2xl cursor-pointer" src={assets.arrow_right} alt="" />
         </div>
         <div className="flex items-center gap-4">
-            <p className="bg-white text-black text-[15px] px-4 py-1 rounded-2xl cursor-pointer hidden md:block">Explore Premium</p>
+            <p className="bg-white text-black text-[15px] px-4 py-1 rounded-2xl cursor-pointer hidden md:block">Upgrade App</p>
             <p className="bg-black text-white text-[15px] px-4 py-1 rounded-2xl cursor-pointer">Upgrade App</p>
             <p className="bg-purple-500 text-black w-7 h-7 items-center justify-center flex rounded-full cursor-pointer">S</p>
         </div>
